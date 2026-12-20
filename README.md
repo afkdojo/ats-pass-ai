@@ -1,6 +1,6 @@
 # ATS Pass AI
 
-[![Hits](https://hits.sh/github.com/vmsaif/ats-pass-ai.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/ats-pass-ai/)
+[![Hits](https://hits.sh/github.com/afkdojo/ats-pass-ai.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/ats-pass-ai/)
 
 ## Tech Stacks
 
@@ -109,7 +109,7 @@ The system will then compare the user data with the job description to generate 
 
 ### 1: Clone the repository and install the required Python libraries:
 ```bash
-git clone https://github.com/vmsaif/ats-pass-ai
+git clone https://github.com/afkdojo/ats-pass-ai
 ```
 
 ### 2: Install poetry
