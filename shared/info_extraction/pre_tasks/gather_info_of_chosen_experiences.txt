@@ -7,7 +7,7 @@
         "Timeline": "January 2024 - Present",
         "Technologies, frameworks, and tools Used": "Python, SQL, Multiagent Systems, AI, RAG Search",
         "Skills": "AI Development, Programming Languages, Cloud, DevOps",
-        "URL/Link": "https://github.com/vmsaif/ats-pass-ai",
+        "URL/Link": "https://github.com/afkdojo/ats-pass-ai",
         "Short Description": "An AI-powered resume builder application leveraging advanced language models like Gemini Pro and LangChain with a CrewAI-driven Multi-agent System for efficient user data extraction and resume tailoring based on job descriptions, achieving over 85% keyword matching for ATS optimization.",
         "Key Highlights": [
           "Developed an AI-powered resume builder application designed to optimize resumes for Applicant Tracking Systems (ATS).",

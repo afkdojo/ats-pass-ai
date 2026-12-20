@@ -10,7 +10,7 @@
       "Duration": "9 months",
       "Technologies": "Python, SQL, Multiagent Systems, AI, RAG Search",
       "skills": "AI Development, Programming Languages, Cloud, DevOps",
-      "URL": "https://github.com/vmsaif/ats-pass-ai",
+      "URL": "https://github.com/afkdojo/ats-pass-ai",
       "Short Description": "Developed an AI-powered resume builder application leveraging Gemini Pro and LangChain.",
       "Key Highlights": [
         "Developed an AI-powered resume builder application designed to optimize resumes for Applicant Tracking Systems (ATS), improving keyword matching.",

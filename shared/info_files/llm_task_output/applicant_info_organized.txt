@@ -54,70 +54,70 @@ This section contains the project experience acquired by the Applicant during th
  * **Description:** This project involves the creation of an AI powered resume builder application. It uses advanced language models such as Gemini Pro, LangChain and RAG search,  with a Multi-agent System driven by CrewAI  for the efficient extraction of user data and resume tailoring based on user input. It boasts over 85% keyword matching with user provided job descriptions, making it extremely efficient for generating resumes for Applicant Tracking Systems (ATS).
 * **Technical Stack**: Python, SQL, Multiagent Systems, AI, RAG Search
 * **Duration**: January 2024 - Present
-* **GitHub**:  [https://github.com/vmsaif/ats-pass-ai](https://github.com/vmsaif/ats-pass-ai)
+* **GitHub**:  [https://github.com/afkdojo/ats-pass-ai](https://github.com/afkdojo/ats-pass-ai)
 
 
 ## AI PATHFINDING 
 * **Description:** An AI powered game that utilizes the A* algorithm. It uses prompt engineering to enhance the AI generated response times for users. It utilizes industry standard version control and CI/CD best practices such as  Git  for optimal performance.
 * **Technical Stack:** CI/CD, A* Algorithm, Java, Git
 * **Duration**:  September 2023 - December 2023
-* **Github**: [https://github.com/vmsaif/ant-path-finding-using-A-Star-algorithm](https://github.com/vmsaif/ant-path-finding-using-A-Star-algorithm)
+* **Github**: [https://github.com/afkdojo/ant-path-finding-using-A-Star-algorithm](https://github.com/afkdojo/ant-path-finding-using-A-Star-algorithm)
 
 
 ## Blockchain Car Mileage Tracker
 * **Description:** A blockchain based application designed for use in the automobile industry, by insurance companies, as a system to track car mileage, Built using Docker and Vue.js, it  is a completely transparent solution to reduce instances of car mileage fraud by providing tamper proof car mileage data via the blockchain.  
 * **Technical Stack:** Docker, Vue.js, Blockchain, Smart Contracts
 * **Duration:** January 2023 - March 2023
-* **Github**:  [https://github.com/vmsaif/blockChainCarMilageTracker](https://github.com/vmsaif/blockChainCarMilageTracker)
+* **Github**:  [https://github.com/afkdojo/blockChainCarMilageTracker](https://github.com/afkdojo/blockChainCarMilageTracker)
 
 ## Recursive Ray Tracing 
 * **Description:**  Developed using  OpenGL and C++ this program implements the 3D graphics rendering technique know as  "Recursive Ray Tracing".
 * **Technical Stack:** 3D Graphics, OpenGL, C++ 
 * **Duration:** May 2023 - July 2023
-* **Github**: [https://github.com/vmsaif/recursive-ray-tracing-program-in-openGL](https://github.com/vmsaif/recursive-ray-tracing-program-in-openGL)
+* **Github**: [https://github.com/afkdojo/recursive-ray-tracing-program-in-openGL](https://github.com/afkdojo/recursive-ray-tracing-program-in-openGL)
 
 
 ## Bank Account System
 * **Description:** This project contains a simulation of a bank account system that makes use of  object-oriented design and polymorphism using Java and File I/O operations.  It's a scalable project that has open-source collaboration features via detailed documentation and public access provided through Github. 
 * **Technical Stack:** Java, File I/O
 * **Duration:** Object-Oriented Design, Polymorphism
-* **Github:** [https://github.com/vmsaif/bankAccountSystem](https://github.com/vmsaif/bankAccountSystem)
+* **Github:** [https://github.com/afkdojo/bankAccountSystem](https://github.com/afkdojo/bankAccountSystem)
 
 ## Hosting a Resume on GitHub Pages 
 * **Description:** This project provides a detailed and comprehensive, beginner-friendly, guide on hosting static websites and technical documentation using GitHub pages. It illustrates the development processes using  Markdown, Jekyll and  Git  for optimal version control and ease of deployment to GitHub pages. 
 * **Technical Stack:**  Markdown, Jekyll, GitHub Pages, Documentation,  Git. 
 * **Duration**:  April 2023 - April 2023
-* **Github**:  [https://github.com/vmsaif/hosting-a-resume-on-gitHub-pages/](https://github.com/vmsaif/hosting-a-resume-on-gitHub-pages/)
+* **Github**:  [https://github.com/afkdojo/hosting-a-resume-on-gitHub-pages/](https://github.com/afkdojo/hosting-a-resume-on-gitHub-pages/)
 
 ## ELF Binary Analysis 
 * **Description**:  This project implements an ELF header parsing and analysis tool using C that greatly simplifies and improves the debugging experience and product knowledge base documentation.  The project emphasized using a variety of debugging, documentation, and system analysis methodologies resulting in a project with  a 20%  improvement in debugging efficiency.
 * **Technical Stack**: C Programming, Debugging, Linux OS. 
 * **Duration**:  Nov 2022 - Dec 2022
-* **Github**:  [https://github.com/vmsaif/readingAndInterpretingBinary](https://github.com/vmsaif/readingAndInterpretingBinary)
+* **Github**:  [https://github.com/afkdojo/readingAndInterpretingBinary](https://github.com/afkdojo/readingAndInterpretingBinary)
 
 ## OpenGL Sphere Lighting 
 * **Description**: Explores advanced lighting techniques using the 3D graphics library,  OpenGL,   by developing an interactive application, featuring three light sources, to provide dynamic lighting for  3D spheres, made with glutSolidSphere. The project features  a comprehensive interactive menu for changing the lighting effects and their respective material properties,  leading to an overall improvement in interactivity by 50%.
 * **Technical Stack**: OpenGL,  C++.
 * **Duration**:  April 2023 - June 2023
-* **Github**: [https://github.com/vmsaif/openGL-sphere-lighting-program](https://github.com/vmsaif/openGL-sphere-lighting-program) 
+* **Github**: [https://github.com/afkdojo/openGL-sphere-lighting-program](https://github.com/afkdojo/openGL-sphere-lighting-program)
 
 ## Reversible Learning APP
 * **Description**: A collaborative project focused on enhancing study habits and promoting learning using an Android app. The "Reversible Learning"  app is developed using Java in Android studio, it leverages  Junit  for a robust unit and integration testing suite leading to a decrease in post-release bugs by 25%. The app features robust database management using HSQLDB, as well as intuitive user interfaces to improve the user experience and UI/UX design.
 * **Technical Stack:** SQL, Android Studio, Java, JUnit
 * **Duration**: January 2021 - April 2021 
-* **Github**: [https://github.com/vmsaif/reversibleLearning](https://github.com/vmsaif/reversibleLearning)
+* **Github**: [https://github.com/afkdojo/reversibleLearning](https://github.com/afkdojo/reversibleLearning)
 
 ## Connect 4 Game
 * **Description**: An implementation of the classic game of connect 4 in a digital format, featuring strategic AI decision-making for a fun and engaging single-player experience. The game was developed using an agile development framework incorporating  CI/CD best practices and workflow for streamlined deployment and optimized performance.  Users are pitted against the game's AI on a  6x7  grid. 
 * **Technical Stack:**  Java, AI Decision Making,  CI/CD 
 * **Duration**:  February 2023 - April 2023
-* **Github**:  [https://github.com/vmsaif/connect4-with-minimax-algorithm-in-java](https://github.com/vmsaif/connect4-with-minimax-algorithm-in-java)
+* **Github**:  [https://github.com/afkdojo/connect4-with-minimax-algorithm-in-java](https://github.com/afkdojo/connect4-with-minimax-algorithm-in-java)
 
 ## TCP Chat Application 
 * **Description**: This project is a  TCP  powered multi-threaded chat application developed in Java featuring client-server based architecture using the TCP/IP  protocol, it includes standard features expected from chat applications such as the ability to join/leave chat rooms, create rooms, view room details, and has an uptime of  99.9%   This project is ideal for demonstrating network programming capabilities and  understanding asynchronous event handling through the use of  multithreading in Java.
 * **Technical Stack:**  TCP/IP, Multithreading,  Networking,  Java.
 * **Duration**:  October 2022 - December 2022 
-* **Github**: [https://github.com/vmsaif/tcpChatJava](https://github.com/vmsaif/tcpChatJava)
+* **Github**: [https://github.com/afkdojo/tcpChatJava](https://github.com/afkdojo/tcpChatJava)
 
 ##  Data Visualization with R
 * **Description:**  The application of statistical and data analysis methods  to process and create useful visualizations using  R, this project is ideal to demonstrate Data Analytics proficiency similar to what would be encountered with a tool such as  Power BI.
@@ -135,13 +135,13 @@ This section contains the project experience acquired by the Applicant during th
 * **Description**: Developed using C this multithreaded application simulates different  CPU scheduling techniques using Linux and Bash scripting,  as well as the  Git version control for industry standard code management and streamlined collaborative development, this project is an excellent demonstration of mastery with parallel processing. 
 * **Technical Stack**: C, Multithreading, Linux,  Bash,  Git.
 * **Duration**: June 2023 - August 2023
-* **Github**:  [https://github.com/vmsaif/cpu_scheduling](https://github.com/vmsaif/cpu_scheduling)
+* **Github**:  [https://github.com/afkdojo/cpu_scheduling](https://github.com/afkdojo/cpu_scheduling)
 
 ## Go-Back-N Protocol Simulation 
 * **Description**: Developed in python,  this project implements a simulation of the  Go-Back-N  protocol, emphasizing the role of  dynamic window sizing  through the use of data visualization tools for tasks such as generating plots, illustrating network flow, network protocol performance  using matplotlib  It resulted in a  65%  increase in the understanding of networking protocols, and their applications for optimizing data transmission.
 * **Technical Stack:** Python, Networking, Matplotlib.
 * **Duration**: Nov 2022 - Dec 2022
-* **Github:** [https://github.com/vmsaif/gbnProtocolSimulation](https://github.com/vmsaif/gbnProtocolSimulation)
+* **Github:** [https://github.com/afkdojo/gbnProtocolSimulation](https://github.com/afkdojo/gbnProtocolSimulation)
 
 
 # Experience

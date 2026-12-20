@@ -102,7 +102,7 @@ Led the development of a multi-agent system with CrewAI, LangChain, Gemini, and 
     \item Utilized advanced AI models and multi-agent technologies to dynamically personalize resumes, demonstrating cutting-edge technical and analytical capabilities.
     \item Engineered a system that extracts user data and analyzes job descriptions with advanced AI tools like Gemini Pro and RAG Search, achieving over 85\% keyword alignment and optimizing resumes for ATS.
     \item Developed scalable architecture to anticipate future needs and adaptations, showcasing foresight and a commitment to innovation.
-    \item Project repository available on \href{https://github.com/vmsaif/ats-pass-ai}{\underline{GitHub}}.
+    \item Project repository available on \href{https://github.com/afkdojo/ats-pass-ai}{\underline{GitHub}}.
     \end{tightemize}
 \sectionsep
 
@@ -123,7 +123,7 @@ Initiated and developed a blockchain application to securely track and verify ve
 % \item Built a simple web interface for insurance companies to access up-to-date mileage data, ensuring transparency.
 % \item Successfully integrated blockchain technology, potentially \textbf{leading to a 30\% reduction} in mileage fraud claims.
 \item Collaborated closely as a team to design, develop, and test the application, demonstrating strong team collaboration and problem-solving skills.
-\item Project details \href{https://github.com/vmsaif/blockChainCarMilageTracker}{\underline{GitHub Link.}}
+\item Project details \href{https://github.com/afkdojo/blockChainCarMilageTracker}{\underline{GitHub Link.}}
 \end{tightemize}
 \sectionsep
 
@@ -145,7 +145,7 @@ A Java-based game development project that leveraged the A* algorithm to create 
 \item Utilized CI/CD practices, \textbf{resulting in a 50\% reduction} in deployment time.
 \item Enhanced problem-solving and analytical skills through the implementation of the A* pathfinding algorithm.
 \item Applied fundamental software development and testing processes to ensure robust application performance.
-\item Project repository here on \href{https://github.com/vmsaif/ant-path-finding-using-A-Star-algorithm}{\underline{GitHub}}.
+\item Project repository here on \href{https://github.com/afkdojo/ant-path-finding-using-A-Star-algorithm}{\underline{GitHub}}.
 \end{tightemize}
 \sectionsep
 
@@ -163,7 +163,7 @@ A Java-based game development project that leveraged the A* algorithm to create 
 % \item Utilized C++ for algorithm development, showing proficiency in modern object-oriented languages akin to C\#.
 \item Applied geometry and generic math skills to calculate light paths and surface interactions.
 % \item Explored multi-threaded rendering processes, aligning with interests in multi-threaded parallel processing methodologies.
-\item Project repository and implementation details available on \href{https://github.com/vmsaif/recursive-ray-tracing-program-in-openGL}{\underline{GitHub}}.
+\item Project repository and implementation details available on \href{https://github.com/afkdojo/recursive-ray-tracing-program-in-openGL}{\underline{GitHub}}.
 \end{tightemize}
 \sectionsep
 
@@ -182,7 +182,7 @@ Developed a Java application to simulate a bank account system, showcasing objec
 \begin{tightemize}
     \item Developed scalable Java applications, showcasing a deep understanding of object-oriented programming \textbf{optimizing process efficiency by 30\%}.
     \item Implemented an intricate class hierarchy, demonstrating polymorphism with diverse account types and transaction handling.
-    \item Facilitated open-source collaboration with documentation, accessible \href{https://github.com/vmsaif/bankAccountSystem}{\underline{here}}.
+    \item Facilitated open-source collaboration with documentation, accessible \href{https://github.com/afkdojo/bankAccountSystem}{\underline{here}}.
 \end{tightemize}
 \sectionsep
 
@@ -201,7 +201,7 @@ A comprehensive guide for hosting and formatting a resume on GitHub Pages, demon
     \item Illustrated the process of setting up a GitHub repository and deploying a static site using GitHub Pages.
     \item Emphasized beginner-friendly methods for web hosting and documentation.
     \item Showcased ability to create clear, structured technical documentation accessible online.
-    \item Find the project \href{https://github.com/vmsaif/hosting-a-resume-on-gitHub-pages/}{\underline{here}}.
+    \item Find the project \href{https://github.com/afkdojo/hosting-a-resume-on-gitHub-pages/}{\underline{here}}.
 \end{tightemize}
 \sectionsep
 
@@ -217,7 +217,7 @@ Implemented ELF header analysis tool in C, emphasizing debugging, system analysi
 \item Demonstrated expertise in C for ELF binary parsing and system operations, vital for product support and development.
 \item Enhanced debugging efficiency by 20\%, showcasing problem-solving abilities essential for customer technical assistance.
 \item Actively contributed to technical documentation for product and knowledge base improvement.
-\item Project repository: \href{https://github.com/vmsaif/readingAndInterpretingBinary}{\underline{here}}.
+\item Project repository: \href{https://github.com/afkdojo/readingAndInterpretingBinary}{\underline{here}}.
 \end{tightemize}
 \sectionsep
 
@@ -232,12 +232,12 @@ Developed a C program to extract key information from ELF headers of binary file
 \item Utilized debugging methods to identify and resolve parsing errors, reflecting the job's emphasis on debugging skills and product issue diagnosis.
 \item Enhanced system analysis efficiency by 20\%, demonstrating an ability to systematically approach and solve technical challenges—a key trait for supporting LUCID's engineering and product teams.
 \item Prepared detailed documentation and example use cases based on customer scenarios, contributing to the creation and update of product manuals and knowledge base articles as mentioned in the job duties.
-\item Project repository with source code and implementation details is available at \href{https://github.com/vmsaif/readingAndInterpretingBinary}{\underline{here}}, exemplifying a commitment to open-source collaboration and knowledge sharing with peers and customers.
+\item Project repository with source code and implementation details is available at \href{https://github.com/afkdojo/readingAndInterpretingBinary}{\underline{here}}, exemplifying a commitment to open-source collaboration and knowledge sharing with peers and customers.
 
 % \item Analyzed ELF formatted binaries, enhancing understanding of low-level system operations.
 % \item Increased efficiency in debugging and system analysis by 20\%.
 % \item Compiled and executed the program with detailed instructions and sample outputs.
-% \item Project repository available at \href{https://github.com/vmsaif/readingAndInterpretingBinary}{\underline{here}}.
+% \item Project repository available at \href{https://github.com/afkdojo/readingAndInterpretingBinary}{\underline{here}}.
 \end{tightemize}
 \sectionsep
 
@@ -256,7 +256,7 @@ Explored advanced lighting techniques in OpenGL by creating an interactive appli
 \item Developed an application with three distinct light sources, offering comprehensive insights into lighting effects.
 \item Enhanced user interactivity by 50\% through an interactive menu system for real-time modifications of light and material.
 \item Utilized `glutSolidSphere` for accurate sphere rendering, showcasing the effects of different lighting conditions.
-\item Project repository and implementation details available on \href{https://github.com/vmsaif/openGL-sphere-lighting-program}{\underline{here}}.
+\item Project repository and implementation details available on \href{https://github.com/afkdojo/openGL-sphere-lighting-program}{\underline{here}}.
 \end{tightemize}
 \sectionsep
 % \vspace{7pt}
@@ -275,7 +275,7 @@ Collaborated with a team to develop "Reversible Learning", an Android app for en
     \item Employed \textbf{JUnit} for comprehensive unit and integration testing, \textbf{resulting in a 25\% decrease} in post-release bugs.
     \item Demonstrated adaptability and effective communication by working in a team environment to meet project deadlines and objectives.
     \item Developed an intuitive user interface (UI) for note organization and question archiving.
-    \item Project accessible on GitHub: \href{https://github.com/vmsaif/reversibleLearning}{\underline{\textbf{here}}}.
+    \item Project accessible on GitHub: \href{https://github.com/afkdojo/reversibleLearning}{\underline{\textbf{here}}}.
 \end{tightemize}
 \sectionsep
 
@@ -301,13 +301,13 @@ Developed a digital version of the classic Connect 4 game, facilitating user vs.
 % \item Implemented strategic AI decision-making, enhancing game complexity and player engagement.
 % \item \textbf{Reduced deployment time by 50\%} through efficient CI/CD practices.
 % \item Enhanced user engagement through competitive AI gameplay.
-% \item Engaged in structured hands-on training for cross-platform deployment, optimizing CI/CD pipelines, available in this \href{https://github.com/vmsaif/connect4-with-minimax-algorithm-in-java}{\underline{\textbf{link}}}.
+% \item Engaged in structured hands-on training for cross-platform deployment, optimizing CI/CD pipelines, available in this \href{https://github.com/afkdojo/connect4-with-minimax-algorithm-in-java}{\underline{\textbf{link}}}.
 
 \item Implemented strategic AI decision-making, enhancing game complexity and player engagement.
 \item Implemented efficient CI/CD workflows to streamline development and deployment processes.
 \item Engaged in performance tuning and stability testing to ensure a seamless gaming experience.
 % \item Coordinated within a team environment, practicing effective communication and project management skills.
-\item Access to project details and code here on \href{https://github.com/vmsaif/connect4-with-minimax-algorithm-in-java}{\underline{GitHub}}.
+\item Access to project details and code here on \href{https://github.com/afkdojo/connect4-with-minimax-algorithm-in-java}{\underline{GitHub}}.
 
 \end{tightemize}
 \sectionsep
@@ -331,10 +331,10 @@ Developed a Java chat application for real-time client-server communication usin
     \item Enabled features like room creation, joining/leaving rooms, and viewing room details.
     \item \textbf{Achieved a 99.9\% uptime and stability} rate, enhancing user experience and application stability.
     % % \item Facilitated real-time message exchange across multiple chat rooms.
-    % \item Project repository and further details can be found \href{https://github.com/vmsaif/tcpChatJava}{\underline{here}}.
+    % \item Project repository and further details can be found \href{https://github.com/afkdojo/tcpChatJava}{\underline{here}}.
     \item Demonstrated expertise in Java with a focus on real-time data processing and efficient resource management.
     % \item Developed with an agile methodology, adapting to changing requirements and incorporating feedback into the development process.
-    \item Source code and documentation available on GitHub: \href{https://github.com/vmsaif/tcpChatJava}{\underline{\textbf{here}}}
+    \item Source code and documentation available on GitHub: \href{https://github.com/afkdojo/tcpChatJava}{\underline{\textbf{here}}}
 \end{tightemize}
 \sectionsep
 
@@ -388,7 +388,7 @@ Developed a comprehensive portfolio website to showcase my projects, skills, and
 \item Practiced Linux OS administration and Bash scripting for system programming, reflecting skills in managing unix-based environment systems.
 \item Employed Git for source control, aligning with industry-standard version control practices.
 % \item Focused on the full life cycle development, from design through unit testing and code reviews, mirroring the structured design methodologies sought by Lincoln Electric.
-\item Project repository here on \href{https://github.com/vmsaif/cpu_scheduling} {\underline{GitHub}}.
+\item Project repository here on \href{https://github.com/afkdojo/cpu_scheduling} {\underline{GitHub}}.
 \end{tightemize}
 \sectionsep
 
@@ -405,7 +405,7 @@ Developed Python simulations of the Go-Back-N (GBN) protocol, focusing on dynami
 \begin{tightemize}
 \item Simulated packet loss and generated visualizations with matplotlib to illustrate protocol performance. Increased understanding of networking protocols and data transmission by 65\%.
 \item Analyzed adaptive window sizing benefits for flow control in networking.
-\item Project repository \href{https://github.com/vmsaif/gbnProtocolSimulation}{\underline{\textbf{here}}}.
+\item Project repository \href{https://github.com/afkdojo/gbnProtocolSimulation}{\underline{\textbf{here}}}.
 \end{tightemize}
 \sectionsep
 

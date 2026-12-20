@@ -8,7 +8,7 @@
     "Other Social Media Profiles": [],
     "Personal Website": "saifmahmud.dev",
     "Portfolio": "saifmahmud.dev",
-    "GitHub": "https://github.com/vmsaif",
+    "GitHub": "https://github.com/afkdojo",
     "Address": null,
     "City": "Winnipeg",
     "State": "MB",
